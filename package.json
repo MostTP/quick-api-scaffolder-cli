@@ -1,0 +1,44 @@
+{
+  "name": "@mosttp/quick-api-scaffolder",
+  "version": "1.0.1",
+  "description": "Scaffold a minimal, production-ready Node.js REST API with Express and TypeScript",
+  "type": "commonjs",
+  "main": "dist/cli.js",
+  "bin": {
+    "quick-api-scaffolder": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "cli",
+    "scaffold",
+    "express",
+    "typescript",
+    "rest",
+    "api",
+    "generator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
